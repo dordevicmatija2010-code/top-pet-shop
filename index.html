@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Top Pet Shop — Sve za vaše kućne ljubimce na jednom mestu. Hrana, oprema, igračke za pse, mačke, ptice i glodare. Bulevar Nemanjića 1, Niš." />
+  <title>Top Pet Shop — Niš</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================== NAVBAR ================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="nav-logo-icon">🐾</span>
+        <span>
+          <span class="logo-green">Top</span><span class="logo-orange">Pet</span><span class="logo-green">Shop</span>
+        </span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Otvori meni" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Početna</a></li>
+        <li><a href="#categories" class="nav-link">Kategorije</a></li>
+        <li><a href="#products" class="nav-link">Proizvodi</a></li>
+        <li><a href="#about" class="nav-link">O nama</a></li>
+        <li><a href="#contact" class="nav-link">Kontakt</a></li>
+      </ul>
+
+      <a href="tel:0606860003" class="nav-cta">
+        <span class="nav-cta-icon">📞</span>
+        <span class="nav-cta-text">060 686 00 03</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ================== HERO ================== -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-pill">📍 Niš · Bulevar Nemanjića 1</span>
+        <h1 class="hero-title">
+          Sve za vaše<br/>
+          <span class="hero-italic">kućne ljubimce</span><br/>
+          na jednom mestu.
+        </h1>
+        <p class="hero-subtitle">
+          Hrana, oprema, igračke i sve ostalo — u Vašem omiljenom kraju u Nišu, blizu Delta Planet tržnog centra.
+        </p>
+        <div class="hero-ctas">
+          <a href="#products" class="btn btn--primary">Pogledaj proizvode →</a>
+          <a href="tel:0606860003" class="btn btn--ghost">Pozovi nas</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num">1000+</span>
+            <span class="hero-stat-label">srećnih ljubimaca</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">15+</span>
+            <span class="hero-stat-label">brendova hrane</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">7</span>
+            <span class="hero-stat-label">dana u nedelji</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="hero-photo hero-photo--main">
+          <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&h=1000&fit=crop&q=85"
+               alt="Srećan pas"
+               onerror="this.src='https://placedog.net/800/1000?id=1'" />
+        </div>
+        <div class="hero-photo hero-photo--small">
+          <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400&h=400&fit=crop&q=85"
+               alt="Mačka"
+               onerror="this.src='https://placekitten.com/400/400'" />
+        </div>
+        <div class="hero-blob hero-blob--1"></div>
+        <div class="hero-blob hero-blob--2"></div>
+        <div class="hero-tag hero-tag--paw">🐾</div>
+        <div class="hero-tag hero-tag--heart">♥</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== TRUST STRIP ================== -->
+  <section class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <span class="trust-icon">🕘</span>
+        <div class="trust-text">
+          <strong>Otvoreno svaki dan</strong>
+          <span>Pon-Pet 09-20h · Sub 09-16:30h · Ned 09:30-13h</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">🅿️</span>
+        <div class="trust-text">
+          <strong>Parking ispred lokala</strong>
+          <span>Lako se nalazi i lako se parkira</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">🤝</span>
+        <div class="trust-text">
+          <strong>Stručan tim</strong>
+          <span>Savetujemo Vas pri odabiru</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">🏠</span>
+        <div class="trust-text">
+          <strong>Lokalna prodavnica</strong>
+          <span>Vaš pouzdani komšijski pet shop</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== CATEGORIES ================== -->
+  <section class="categories-section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Pretražite</span>
+        <h2 class="section-title">Po Vašem ljubimcu</h2>
+        <p class="section-subtitle">Pronađite tačno ono što treba — kliknite kategoriju da odmah filtrirate ponudu.</p>
+      </div>
+
+      <div class="cat-grid">
+        <a href="#products" class="cat-card" data-cat-filter="psi">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600&h=600&fit=crop&q=85"
+                 alt="Pas"
+                 onerror="this.src='https://placedog.net/600/600?id=2'" />
+          </div>
+          <div class="cat-body">
+            <h3 class="cat-name">Za pse</h3>
+            <span class="cat-cta">Pogledaj →</span>
+          </div>
+        </a>
+
+        <a href="#products" class="cat-card" data-cat-filter="macke">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600&h=600&fit=crop&q=85"
+                 alt="Mačka"
+                 onerror="this.src='https://placekitten.com/600/600'" />
+          </div>
+          <div class="cat-body">
+            <h3 class="cat-name">Za mačke</h3>
+            <span class="cat-cta">Pogledaj →</span>
+          </div>
+        </a>
+
+        <a href="#products" class="cat-card" data-cat-filter="ptice">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=600&h=600&fit=crop&q=85"
+                 alt="Ptica"
+                 onerror="this.src='https://images.unsplash.com/photo-1444464666168-49d633b86797?w=600&h=600&fit=crop&q=85'" />
+          </div>
+          <div class="cat-body">
+            <h3 class="cat-name">Za ptice</h3>
+            <span class="cat-cta">Pogledaj →</span>
+          </div>
+        </a>
+
+        <a href="#products" class="cat-card" data-cat-filter="glodari">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1591382386627-349b692688ff?w=600&h=600&fit=crop&q=85"
+                 alt="Glodar"
+                 onerror="this.src='https://images.unsplash.com/photo-1535241749838-299277b6305f?w=600&h=600&fit=crop&q=85'" />
+          </div>
+          <div class="cat-body">
+            <h3 class="cat-name">Za glodare</h3>
+            <span class="cat-cta">Pogledaj →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== PRODUCTS ================== -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Naša ponuda</span>
+        <h2 class="section-title">Naši proizvodi</h2>
+        <p class="section-subtitle">Pažljivo odabrani proizvodi koji Vašim ljubimcima pružaju ono najbolje.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter po kategoriji">
+        <button class="filter-btn active" data-filter="all">Sve</button>
+        <button class="filter-btn" data-filter="psi">Psi</button>
+        <button class="filter-btn" data-filter="macke">Mačke</button>
+        <button class="filter-btn" data-filter="ptice">Ptice</button>
+        <button class="filter-btn" data-filter="glodari">Glodari</button>
+      </div>
+
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== ABOUT ================== -->
+  <section class="about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <div class="about-photo about-photo--main">
+          <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=900&h=1100&fit=crop&q=85"
+               alt="Pas i mačka zajedno"
+               onerror="this.src='https://placedog.net/900/1100?id=3'" />
+        </div>
+        <div class="about-photo about-photo--floating">
+          <img src="https://images.unsplash.com/photo-1583511655826-05700d52f4d9?w=400&h=400&fit=crop&q=85"
+               alt="Pas"
+               onerror="this.src='https://placedog.net/400/400?id=4'" />
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-num">★ 4.9</span>
+          <span class="about-badge-text">ocena kupaca</span>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <span class="section-eyebrow">O nama</span>
+        <h2 class="section-title section-title--left">Vaš pouzdani komšijski pet shop u Nišu.</h2>
+        <p class="about-body">
+          Top Pet Shop je vaš pouzdani partner za sve što vaši ljubimci trebaju. Nalazimo se na <strong>Bulevaru Nemanjića 1 u Nišu</strong>, u blizini Delta Planet tržnog centra.
+        </p>
+        <p class="about-body">
+          Nudimo širok asortiman hrane, opreme, igračaka i kozmetike za pse, mačke, ptice i glodare. Naš tim je uvek spreman da Vam pomogne da pronađete pravo rešenje za Vašeg ljubimca.
+        </p>
+        <ul class="about-features">
+          <li><span class="about-feature-icon">✓</span> Premium brendovi hrane za sve vrste ljubimaca</li>
+          <li><span class="about-feature-icon">✓</span> Stručni saveti pri svakoj kupovini</li>
+          <li><span class="about-feature-icon">✓</span> Besplatan parking ispred lokala</li>
+          <li><span class="about-feature-icon">✓</span> Otvoreno 7 dana u nedelji</li>
+        </ul>
+
+        <div class="about-pills">
+          <span class="about-pill">📍 Bulevar Nemanjića 1, Niš</span>
+          <a href="tel:0606860003" class="about-pill about-pill--link">📞 060 686 00 03</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== VISIT CTA ================== -->
+  <section class="visit-cta">
+    <div class="container visit-cta-inner">
+      <div class="visit-cta-text">
+        <span class="section-eyebrow visit-eyebrow">Posetite nas</span>
+        <h2 class="visit-cta-title">Svratite kod nas — uvek vas <span class="visit-italic">čekamo</span>.</h2>
+        <p class="visit-cta-sub">Niš · Bulevar Nemanjića 1 · 5 minuta od Delta Planet tržnog centra</p>
+        <div class="visit-cta-actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Bulevar+Nemanji%C4%87a+1+Ni%C5%A1" target="_blank" rel="noopener" class="btn btn--primary">Pronađi nas na mapi →</a>
+          <a href="https://instagram.com/top_pet_shop_" target="_blank" rel="noopener" class="btn btn--ghost btn--ghost-light">Prati nas na Instagramu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== FOOTER ================== -->
+  <footer class="footer" id="contact">
+    <div class="footer-main">
+      <div class="container footer-grid">
+
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="nav-logo-icon">🐾</span>
+            <span class="footer-logo-green">Top</span><span class="footer-logo-orange">Pet</span><span class="footer-logo-green">Shop</span>
+          </div>
+          <p class="footer-tagline">Sve za Vaše kućne ljubimce<br/>na jednom mestu.</p>
+          <p class="footer-location">Bulevar Nemanjića 1, Niš</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Radno vreme</h4>
+          <ul class="footer-hours-list">
+            <li><span>Pon–Pet</span><span>09:00–20:00</span></li>
+            <li><span>Subota</span><span>09:00–16:30</span></li>
+            <li><span>Nedelja</span><span>09:30–13:00</span></li>
+          </ul>
+          <p class="footer-parking">🅿️ Parking ispred lokala</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Kategorije</h4>
+          <ul class="footer-list">
+            <li><a href="#products" class="footer-link" data-cat-filter="psi">Za pse</a></li>
+            <li><a href="#products" class="footer-link" data-cat-filter="macke">Za mačke</a></li>
+            <li><a href="#products" class="footer-link" data-cat-filter="ptice">Za ptice</a></li>
+            <li><a href="#products" class="footer-link" data-cat-filter="glodari">Za glodare</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Kontakt</h4>
+          <ul class="footer-list">
+            <li>
+              <a href="https://instagram.com/top_pet_shop_" target="_blank" rel="noopener noreferrer" class="footer-link">
+                @top_pet_shop_
+              </a>
+            </li>
+            <li><a href="tel:0606860003" class="footer-link">060 686 00 03</a></li>
+            <li><span>Bulevar Nemanjića 1, Niš</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2024 Top Pet Shop · Niš</p>
+        <p class="footer-tagline-small">Napravljeno s ljubavlju za Vaše ljubimce 🐾</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================== MODAL ================== -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-el">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Zatvori prozor">&times;</button>
+      <div class="modal-image">
+        <img id="modal-image-el" src="" alt="" />
+      </div>
+      <div class="modal-content">
+        <span class="modal-badge" id="modal-badge-el"></span>
+        <h3 class="modal-title" id="modal-title-el"></h3>
+        <p class="modal-desc" id="modal-desc-el"></p>
+        <div class="modal-price-wrap">
+          <div>
+            <span class="modal-price-label">Cena</span>
+            <span class="modal-price" id="modal-price-el"></span>
+          </div>
+          <a href="tel:0606860003" class="btn btn--primary">📞 Pozovi i naruči</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
